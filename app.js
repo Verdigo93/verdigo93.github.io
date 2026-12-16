@@ -67,6 +67,7 @@ const T = {
     own:'Own project', client:'Built for a brand', features:'Key features', tech:'Built with', purpose:'Why it exists',
     open:'Open in Telegram', openApp:'Open the app', source:'Source code', watch:'Watch demo video', ask:'Request a demo',
     all:'All', shorts:'Shorts & Reels', long:'Long-form Videos', podcast:'Podcasts & Interviews', multicam:'Multicam Editing', promo:'Promotional Videos', motion:'Motion Graphics',
+    ctaT:'Have an idea for a bot?', ctaD:'Tell me what it should do. I’ll show you a similar demo and suggest how to build yours.', ctaB:'Discuss a project',
     full:'Watch the full version ↗', ai:'AI-generated visuals', stock:'Stock footage · demo', did:'What I did',
     readX:'More on X ↗', data:'Data', send:'Send request', sendTg:'Copy & open Telegram', sending:'Sending…',
     sent:'Thank you! Your request has been sent. I usually reply within a day.',
@@ -82,6 +83,7 @@ const T = {
     own:'Власний проєкт', client:'Зроблено для бренду', features:'Основні функції', tech:'Технології', purpose:'Навіщо',
     open:'Відкрити в Telegram', openApp:'Відкрити застосунок', source:'Код на GitHub', watch:'Дивитися демо-відео', ask:'Запросити демо',
     all:'Усе', shorts:'Шортси й рілси', long:'Довгі відео', podcast:'Подкасти й інтерв\'ю', multicam:'Кілька камер', promo:'Промо-ролики', motion:'Моушн-графіка',
+    ctaT:'Маєте ідею для бота?', ctaD:'Розкажіть, що він має робити. Покажу схоже демо й підкажу, як зробити ваш.', ctaB:'Обговорити проєкт',
     full:'Дивитися повністю ↗', ai:'ШІ-візуали', stock:'Сток · демо', did:'Що я зробив',
     readX:'Більше в X ↗', data:'Дані', send:'Надіслати заявку', sendTg:'Скопіювати й відкрити Telegram', sending:'Надсилаю…',
     sent:'Дякую! Заявку надіслано. Зазвичай відповідаю протягом доби.',
@@ -125,7 +127,7 @@ const PROJECTS = [
   },
   {
     id:'cryptopulse', status:'demo', owner:'own', title:'CryptoPulse',
-    imgs:['img/cryptopulse_ui.jpg'], pos:'center 62%',
+    imgs:['img/cryptopulse_ui.jpg'],
     cat:{en:'Telegram bot · trading assistant', uk:'Telegram-бот · помічник трейдера'},
     purpose:{en:'Helps a futures trader plan a position before entering it and keep track of it afterwards.', uk:'Допомагає трейдеру ф\'ючерсів спланувати позицію до входу й стежити за нею після.'},
     features:{
@@ -295,7 +297,7 @@ function renderProjects() {
   </article>`;
   $('#projectGrid').innerHTML = PROJECTS.filter(p => !p.featured).map(p => `
   <article class="proj reveal in ${p.wide ? 'wide' : ''}" id="p-${p.id}">
-    <div class="proj-shot ${p.banner ? 'banner' : ''} ${p.wide ? 'land' : ''}"><img src="${p.imgs[0]}" ${p.pos ? `style="object-position:${p.pos}"` : ''} loading="lazy" decoding="async" alt="${esc(L(p.title))} — screenshot"></div>
+    <div class="proj-shot ${p.banner ? 'banner' : p.wide ? 'land' : 'phone'}"><img src="${p.imgs[0]}" ${p.pos ? `style="object-position:${p.pos}"` : ''} loading="lazy" decoding="async" alt="${esc(L(p.title))} — screenshot"></div>
     <div class="proj-body">
       <div class="chips">${statusChip(p.status)}<span class="chip ${p.owner === 'client' ? 'chip-hl' : ''}">${esc(t(p.owner))}</span></div>
       <h3>${esc(L(p.title))}</h3>
@@ -307,6 +309,17 @@ function renderProjects() {
       <div class="actions">${linkBtns(p)}</div>
     </div>
   </article>`).join('');
+  // fill the empty grid cell before the wide cards with a call to action
+  const firstWide = $('#projectGrid .proj.wide');
+  firstWide.insertAdjacentHTML('beforebegin', `
+  <article class="proj proj-cta reveal in">
+    <div class="proj-body">
+      <span class="svc-ico"><svg viewBox="0 0 24 24"><path d="M21 4L3 11l6 2 2 6 3-4 4 3z"/></svg></span>
+      <h3>${esc(t('ctaT'))}</h3>
+      <p>${esc(t('ctaD'))}</p>
+      <div class="actions"><a class="btn btn-primary btn-sm" href="#contact" data-type="bot">${esc(t('ctaB'))}</a></div>
+    </div>
+  </article>`);
 }
 
 let vfilter = 'all';
