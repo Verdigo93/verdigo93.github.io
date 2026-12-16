@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=4">
 <script>
   (function(){try{var t=localStorage.getItem('theme');if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.dataset.theme=t;var l=localStorage.getItem('lang');if(l)document.documentElement.lang=l;}catch(e){}})();
 </script>
@@ -78,26 +78,22 @@
   </div>
 
   <div class="hero-visual" aria-label="Examples of my work">
-    <figure class="hv hv-app tilt" aria-hidden="true">
-      <img src="img/emotions_ui.jpg" width="560" height="964" alt="">
-    </figure>
     <figure class="hv hv-web tilt">
-      <div class="hv-bar"><i></i><i></i><i></i><span>Base Activity Hub</span></div>
-      <figcaption data-i18n="hv.web">Web app · dashboard</figcaption>
+      <div class="hv-bar"><i></i><i></i><i></i><span>base-activity-hub</span></div>
       <img src="img/basehub.jpg" width="1000" height="890" alt="Base Activity Hub web dashboard">
+      <figcaption data-i18n="hv.web">Web app · dashboard</figcaption>
     </figure>
-    <figure class="hv hv-bot tilt">
+    <figure class="hv hv-phone hv-bot tilt">
       <figcaption><i class="live-dot"></i><span data-i18n="hv.bot">Telegram bot · live</span></figcaption>
-      <img src="img/kash_2.jpg" width="560" height="788" alt="Verdigo Kash Alerts bot in Telegram: new position alert and market analytics menu">
+      <img src="img/kash_hero.jpg" width="500" height="760" alt="Verdigo Kash Alerts bot in Telegram: new position alert and market analytics menu">
     </figure>
-    <figure class="hv hv-video tilt">
+    <figure class="hv hv-phone hv-video tilt">
       <figcaption data-i18n="hv.video">Reel · 9:16</figcaption>
       <video src="media/kashpromo.mp4" poster="media/kashpromo.jpg" muted loop playsinline preload="metadata" id="heroVideo"></video>
     </figure>
     <figure class="hv hv-code">
       <figcaption data-i18n="hv.code">Code excerpt · Kash Alerts</figcaption>
-<pre><code><span class="c"># read-only market data</span>
-GET <span class="s">api.kash.bot/v1/markets</span>
+<pre><code>GET <span class="s">api.kash.bot/v1/markets</span>
 <span class="k">alert</span> before freezeAt: <span class="n">60 · 30 · 15</span> min</code></pre>
     </figure>
   </div>
@@ -305,6 +301,6 @@ GET <span class="s">api.kash.bot/v1/markets</span>
   <div class="lb-cap"><b id="lbt"></b><p id="lbc"></p><a id="lbl" target="_blank" rel="noopener" hidden></a></div>
 </div>
 
-<script src="app.js"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>
