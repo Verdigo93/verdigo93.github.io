@@ -100,7 +100,7 @@ const T = {
 const PROJECTS = [
   {
     id:'kash', featured:true, status:'live', owner:'own', title:'Verdigo Kash Alerts Bot',
-    imgs:['img/kash_2.jpg','img/kash_1.jpg'],
+    imgs:['img/kash_feed.jpg','img/kash_menu.jpg'],
     cat:{en:'Telegram bot · prediction markets', uk:'Telegram-бот · ринки прогнозів'},
     purpose:{
       en:'Kash markets stop trading at a fixed time, and it is easy to miss the moment. The bot watches the markets for you: it reminds you before trading freezes, shows where the volume is, flags large public positions and links straight to the market. It has been running on a server 24/7 and works with the Kash API.',
@@ -293,7 +293,7 @@ function renderProjects() {
       <div class="actions">${linkBtns(f)}</div>
       <p class="small">${esc(L(f.note))}</p>
     </div>
-    <div class="feature-shots">${f.imgs.map((s, i) => `<img src="${s}" width="560" height="788" loading="lazy" decoding="async" alt="${esc(L(f.title))} — screenshot ${i + 1}">`).join('')}</div>
+    <div class="feature-shots">${f.imgs.map((s, i) => `<img src="${s}" width="487" height="${i ? 478 : 445}" loading="lazy" decoding="async" alt="${esc(L(f.title))} — screenshot ${i + 1}">`).join('')}</div>
   </article>`;
   $('#projectGrid').innerHTML = PROJECTS.filter(p => !p.featured).map(p => `
   <article class="proj reveal in ${p.wide ? 'wide' : ''}" id="p-${p.id}">
