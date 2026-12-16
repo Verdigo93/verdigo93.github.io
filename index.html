@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anatoliy · Verdigo — Telegram bots & video editing</title>
+<meta name="description" content="Anatoliy (Verdigo93): Telegram bots, Mini Apps, Python automation and short-form video editing. Web3 since the testnet days.">
+<meta property="og:title" content="Anatoliy · Verdigo — Telegram bots & video editing">
+<meta property="og:description" content="Telegram bots, Mini Apps, automation and video editing. Web3 since the testnet days.">
+<meta property="og:image" content="media/why_kash.jpg">
+<meta name="theme-color" content="#0b0f0e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f1715'/%3E%3Cpath d='M16 18l16 30 16-30' fill='none' stroke='%2340d6b3' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>
+  (function(){try{var t=localStorage.getItem('theme');if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.dataset.theme=t;var l=localStorage.getItem('lang');if(l)document.documentElement.lang=l;}catch(e){}})();
+</script>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<div class="glow" aria-hidden="true"></div>
+
+<header class="nav" id="top">
+  <a href="#top" class="logo" aria-label="Verdigo — home">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M16 18l16 30 16-30"/></svg>
+    <span>verdigo</span>
+  </a>
+  <nav class="nav-links" aria-label="Sections">
+    <a href="#services" data-i18n="nav.services">Services</a>
+    <a href="#bots" data-i18n="nav.bots">Bots</a>
+    <a href="#video" data-i18n="nav.video">Video</a>
+    <a href="#web3" data-i18n="nav.web3">Web3</a>
+    <a href="#contact" data-i18n="nav.contact">Contact</a>
+  </nav>
+  <div class="nav-tools">
+    <div class="lang" role="group" aria-label="Language">
+      <button data-lang="en" aria-pressed="true">EN</button>
+      <button data-lang="uk" aria-pressed="false">UA</button>
+    </div>
+    <button class="theme-btn" id="themeBtn" aria-label="Toggle light / dark theme">
+      <svg class="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow reveal"><span class="dot"></span><span data-i18n="hero.eyebrow">Open for projects · Ukraine, remote</span></p>
+    <h1 class="hero-title">
+      <span class="line"><span data-i18n="hero.l1">I build</span> <em class="rotator" aria-live="polite"><span id="rot">Telegram bots</span></em></span>
+      <span class="line" data-i18n="hero.l2">and cut videos</span>
+      <span class="line" data-i18n="hero.l3">people actually finish.</span>
+    </h1>
+    <p class="hero-sub reveal" data-i18n="hero.sub">I'm Anatoliy, aka Verdigo. Bots that run 24/7 on real APIs, Mini Apps, Python automation, and short-form edits for creators and crypto projects. Before all that, years of testnets, nodes and Web3 communities.</p>
+    <div class="hero-cta reveal">
+      <a class="btn btn-primary magnetic" href="https://www.upwork.com/freelancers/verdigo93" target="_blank" rel="noopener"><span data-i18n="cta.upwork">Hire me on Upwork</span><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+      <a class="btn btn-ghost magnetic" href="https://t.me/Verdigo93" target="_blank" rel="noopener"><span data-i18n="cta.tg">Message on Telegram</span></a>
+    </div>
+    <ul class="badges reveal">
+      <li><b>Upwork</b> <span data-i18n="badge.upwork">Rising Talent · Verified</span></li>
+      <li><b>Kash</b> <span data-i18n="badge.kash">OG · Top-6 Kash Voice</span></li>
+      <li><b>24/7</b> <span data-i18n="badge.live">bot live in production</span></li>
+    </ul>
+  </div>
+
+  <div class="hero-visual" aria-hidden="true">
+    <div class="phone tilt">
+      <div class="phone-top">
+        <div class="ava">K</div>
+        <div><b>Verdigo Kash Alerts</b><small><i class="live-dot"></i> online</small></div>
+      </div>
+      <div class="chat" id="chat"></div>
+    </div>
+    <div class="reel tilt">
+      <video src="media/solana.mp4" poster="media/solana.jpg" muted loop playsinline autoplay></video>
+      <span class="reel-tag">9:16 · reel</span>
+    </div>
+    <div class="code-chip">
+      <span>$ python run.py</span>
+      <span class="ok">✓ polling Kash API…</span>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Python</span><i>✦</i><span>aiogram</span><i>✦</i><span>Telegram Mini Apps</span><i>✦</i><span>REST · WebSocket</span><i>✦</i><span>SQLite · PostgreSQL</span><i>✦</i><span>Docker</span><i>✦</i><span>Shorts · Reels</span><i>✦</i><span>Podcasts</span><i>✦</i><span>Multicam</span><i>✦</i><span>Motion graphics</span><i>✦</i><span>Remotion</span><i>✦</i><span>FFmpeg</span><i>✦</i><span>Base · Solana · x402</span><i>✦</i>
+    <span>Python</span><i>✦</i><span>aiogram</span><i>✦</i><span>Telegram Mini Apps</span><i>✦</i><span>REST · WebSocket</span><i>✦</i><span>SQLite · PostgreSQL</span><i>✦</i><span>Docker</span><i>✦</i><span>Shorts · Reels</span><i>✦</i><span>Podcasts</span><i>✦</i><span>Multicam</span><i>✦</i><span>Motion graphics</span><i>✦</i><span>Remotion</span><i>✦</i><span>FFmpeg</span><i>✦</i><span>Base · Solana · x402</span><i>✦</i>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+  <div class="section-head reveal">
+    <span class="kicker">01</span>
+    <h2 data-i18n="services.title">What I do</h2>
+    <p data-i18n="services.lead">Four things, done properly. You get a working result, not a slide deck.</p>
+  </div>
+  <div class="services">
+    <article class="svc reveal">
+      <div class="svc-ico"><svg viewBox="0 0 24 24"><path d="M21 4L3 11l6 2 2 6 3-4 5 4z"/></svg></div>
+      <h3 data-i18n="svc1.t">Telegram bots & Mini Apps</h3>
+      <p data-i18n="svc1.d">Alerts, monitoring, menus, payments, admin panels, Mini Apps with their own UI. Connected to the APIs you already use.</p>
+      <ul class="tags"><li>Python</li><li>aiogram</li><li>APIs</li><li>Mini Apps</li></ul>
+    </article>
+    <article class="svc reveal">
+      <div class="svc-ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/></svg></div>
+      <h3 data-i18n="svc2.t">Video editing</h3>
+      <p data-i18n="svc2.d">Shorts and Reels, podcast clips, two-camera interviews, promo spots and motion graphics. Captions, sound, colour, hook in the first seconds.</p>
+      <ul class="tags"><li>9:16</li><li>16:9</li><li>Multicam</li><li>Captions</li></ul>
+    </article>
+    <article class="svc reveal">
+      <div class="svc-ico"><svg viewBox="0 0 24 24"><path d="M4 7l4 4-4 4M11 17h9"/></svg></div>
+      <h3 data-i18n="svc3.t">Automation & web apps</h3>
+      <p data-i18n="svc3.d">Python scripts, webhooks, dashboards and small web apps that take routine work off your hands.</p>
+      <ul class="tags"><li>Python</li><li>Webhooks</li><li>Dashboards</li></ul>
+    </article>
+    <article class="svc reveal">
+      <div class="svc-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14 0 18M12 3c-3 3.5-3 14 0 18"/></svg></div>
+      <h3 data-i18n="svc4.t">Web3 launch support</h3>
+      <p data-i18n="svc4.d">Testing, feedback from a real user's seat, bots for your community, content for X. I know how crypto communities live from the inside.</p>
+      <ul class="tags"><li>Testnets</li><li>Community</li><li>X</li></ul>
+    </article>
+  </div>
+</section>
+
+<!-- BOTS -->
+<section class="section" id="bots">
+  <div class="section-head reveal">
+    <span class="kicker">02</span>
+    <h2 data-i18n="bots.title">Bots & apps</h2>
+    <p data-i18n="bots.lead">One runs around the clock. The demo bots I switch on when you want to try them: just message me.</p>
+  </div>
+
+  <article class="feature reveal">
+    <div class="feature-copy">
+      <span class="status live"><i class="live-dot"></i><span data-i18n="status.live">Live 24/7</span></span>
+      <h3>Verdigo Kash Alerts Bot</h3>
+      <p data-i18n="kash.d">A Telegram bot for Kash prediction markets. It pulls data from the Kash API and pings you 60, 30 and 15 minutes before a market closes, filters by volume, watches whale trades, keeps your watchlist and links straight to the market.</p>
+      <ul class="checks">
+        <li data-i18n="kash.f1">Closing-time alerts: 60 / 30 / 15 min</li>
+        <li data-i18n="kash.f2">Whale monitoring with your own thresholds</li>
+        <li data-i18n="kash.f3">Volume filter, watchlist, news, analytics</li>
+        <li data-i18n="kash.f4">Hosted on a server, status panel</li>
+      </ul>
+      <a class="btn btn-primary magnetic" id="kashLink" href="https://t.me/VerdigoKashAlertsBot" target="_blank" rel="noopener"><span data-i18n="kash.cta">Open the bot</span><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+    </div>
+    <div class="feature-visual">
+      <div class="alert-card"><small>⏰ 15 min</small><b data-i18n="mock.a1">Market closes soon</b><span data-i18n="mock.a1s">Volume above your filter · open on Kash →</span></div>
+      <div class="alert-card whale"><small>🐋 whale</small><b data-i18n="mock.a2">Large position opened</b><span data-i18n="mock.a2s">Above your threshold · see details →</span></div>
+      <div class="alert-card"><small>⭐ watchlist</small><b data-i18n="mock.a3">3 markets you follow</b><span data-i18n="mock.a3s">Updated just now</span></div>
+    </div>
+  </article>
+
+  <div class="cards">
+    <article class="card reveal">
+      <div class="card-img"><img style="object-position:50% 42%" src="img/emotions.jpg" alt="In the World of Emotions — Mini App cover" loading="lazy"></div>
+      <div class="card-body">
+        <span class="status" data-i18n="status.dev">In active development</span>
+        <h3 data-i18n="emo.t">“In the World of Emotions”</h3>
+        <p data-i18n="emo.d">A Telegram Mini App for a Ukrainian parenting blogger with 150K followers on Instagram. Little kids meet 11 emotions through characters, songs and touch games; every emotion has its own world and mechanics. Built so a 3-year-old can use it alone.</p>
+        <a class="link" href="https://verdigo93.github.io/kraina-emociy/" target="_blank" rel="noopener" data-i18n="emo.cta">Open the app →</a>
+      </div>
+    </article>
+    <article class="card reveal">
+      <div class="card-img"><img src="img/cryptopulse.jpg" alt="CryptoPulse bot banner" loading="lazy"></div>
+      <div class="card-body">
+        <span class="status" data-i18n="status.demo">Demo on request</span>
+        <h3>CryptoPulse</h3>
+        <p data-i18n="cp.d">Trader's helper: position size, leverage and liquidation in one message, trade journal, weekly report, prices from three exchanges, charts and price alerts.</p>
+      </div>
+    </article>
+    <article class="card reveal">
+      <div class="card-img"><img src="img/anime.jpg" alt="Verdigo Anime bot banner" loading="lazy"></div>
+      <div class="card-body">
+        <span class="status" data-i18n="status.demo">Demo on request</span>
+        <h3>Verdigo Anime</h3>
+        <p data-i18n="an.d">Anime guide in three languages: search, title cards with posters, where to watch legally, favourites, new-episode notifications.</p>
+      </div>
+    </article>
+    <article class="card reveal">
+      <div class="card-img"><img src="img/english.jpg" alt="English 30 bot banner" loading="lazy"></div>
+      <div class="card-body">
+        <span class="status" data-i18n="status.pilot">Pilot</span>
+        <h3>English 30</h3>
+        <p data-i18n="en.d">English in 30 days: a lesson a day with voice-over, exercises, word review, tests and reminders.</p>
+      </div>
+    </article>
+    <article class="card reveal">
+      <div class="card-img"><img src="img/hub.jpg" alt="Verdigo Hub bot banner" loading="lazy"></div>
+      <div class="card-body">
+        <span class="status" data-i18n="status.demo">Demo on request</span>
+        <h3>Verdigo Hub</h3>
+        <p data-i18n="hub.d">A showcase bot: every bot with its description and stack, an “Open” button and an order form that lands in my Telegram.</p>
+      </div>
+    </article>
+    <article class="card card-text reveal">
+      <div class="card-body">
+        <span class="status" data-i18n="status.web">Web apps</span>
+        <h3>Verdigo Pulse · Base Activity Hub</h3>
+        <p data-i18n="web.d">Pulse finds and tracks events on prediction markets. Base Activity Hub analyses wallet activity on Base: stats, light and dark theme, NFT mint in three tiers paid in USDC, a paid report over x402, sharing to socials.</p>
+        <ul class="tags"><li>Base</li><li>USDC</li><li>x402</li><li>NFT</li></ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- VIDEO -->
+<section class="section" id="video">
+  <div class="section-head reveal">
+    <span class="kicker">03</span>
+    <h2 data-i18n="video.title">Video work</h2>
+    <p data-i18n="video.lead">Seven-second cuts from real edits. Hover or tap to play, click to open bigger. Full versions on YouTube.</p>
+  </div>
+  <div class="filters reveal" role="tablist">
+    <button class="on" data-f="all" data-i18n="f.all">All</button>
+    <button data-f="shorts" data-i18n="f.shorts">Shorts & Reels</button>
+    <button data-f="podcast" data-i18n="f.podcast">Podcasts</button>
+    <button data-f="multicam" data-i18n="f.multicam">2 cameras</button>
+    <button data-f="ads" data-i18n="f.ads">Ads & motion</button>
+  </div>
+  <div class="vgrid" id="vgrid"></div>
+  <div class="center reveal">
+    <a class="btn btn-ghost magnetic" href="https://www.youtube.com/@verdigo93" target="_blank" rel="noopener"><span data-i18n="video.yt">YouTube channel · Verdigo Works</span><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+  </div>
+</section>
+
+<!-- WEB3 -->
+<section class="section" id="web3">
+  <div class="section-head reveal">
+    <span class="kicker">04</span>
+    <h2 data-i18n="web3.title">Web3, from the testnet days</h2>
+    <p data-i18n="web3.lead">Long before bots and edits I was on the other side: running nodes, going through testnets, catching bugs and writing feedback, helping people in Discord and Telegram. So I know what a project needs from its early users.</p>
+  </div>
+  <div class="chain">
+    <div class="chain-item reveal"><b>Optimism</b><span data-i18n="w.op">Testing and community activity on the L2</span></div>
+    <div class="chain-item reveal"><b>Celestia · TIA</b><span data-i18n="w.tia">Node setup and running, testnet participation</span></div>
+    <div class="chain-item reveal"><b>Dymension</b><span data-i18n="w.dym">Testnets and early-user feedback</span></div>
+    <div class="chain-item reveal"><b>Towns</b><span data-i18n="w.towns">Testing the product and helping the community</span></div>
+    <div class="chain-item reveal"><b>Solana</b><span data-i18n="w.sol">Active in the ecosystem and its quests</span></div>
+    <div class="chain-item hot reveal"><b>Kash</b><span data-i18n="w.kash">Kash OG, top-6 Kash Voice. Alerts bot, videos, market reviews and articles on X</span></div>
+  </div>
+  <div class="web3-note reveal">
+    <p data-i18n="web3.note">I write about prediction markets on X: monthly stats, top traders, market breakdowns.</p>
+    <a class="btn btn-ghost magnetic" href="https://x.com/prokopkor" target="_blank" rel="noopener"><span data-i18n="web3.x">Follow on X · @prokopkor</span></a>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="section" id="process">
+  <div class="section-head reveal">
+    <span class="kicker">05</span>
+    <h2 data-i18n="proc.title">How we'd work</h2>
+  </div>
+  <ol class="steps">
+    <li class="reveal"><span>1</span><h4 data-i18n="p1.t">Short brief</h4><p data-i18n="p1.d">You tell me the goal. I ask the questions that matter and give an honest price and timeline, or tell you it's not my thing.</p></li>
+    <li class="reveal"><span>2</span><h4 data-i18n="p2.t">Fast first version</h4><p data-i18n="p2.d">A working bot or a first cut, so you react to something real instead of a description.</p></li>
+    <li class="reveal"><span>3</span><h4 data-i18n="p3.t">Edits until it's right</h4><p data-i18n="p3.d">Your comments, my fixes. Everything is checked before I hand it over.</p></li>
+    <li class="reveal"><span>4</span><h4 data-i18n="p4.t">Handover</h4><p data-i18n="p4.d">Code with a README, or the finished video in the format you need. Keys and passwords stay yours.</p></li>
+  </ol>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="contact-inner reveal">
+    <h2 data-i18n="contact.title">Got a bot or a video in mind?</h2>
+    <p data-i18n="contact.lead">Write to me. I reply in English, Ukrainian or Russian.</p>
+    <div class="contact-links">
+      <a class="clink magnetic" href="https://t.me/Verdigo93" target="_blank" rel="noopener"><small>Telegram</small><b>@Verdigo93</b></a>
+      <a class="clink magnetic" href="https://x.com/prokopkor" target="_blank" rel="noopener"><small>X / Twitter</small><b>@prokopkor</b></a>
+      <a class="clink magnetic" href="https://www.upwork.com/freelancers/verdigo93" target="_blank" rel="noopener"><small>Upwork</small><b>verdigo93</b></a>
+      <a class="clink magnetic" href="https://www.youtube.com/@verdigo93" target="_blank" rel="noopener"><small>YouTube</small><b>Verdigo Works</b></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <span>© <span id="yr">2026</span> Anatoliy · Verdigo</span>
+  <a href="#top" data-i18n="foot.top">Back to top ↑</a>
+</footer>
+
+<div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="Video preview" hidden>
+  <button class="lb-close" aria-label="Close">×</button>
+  <div class="lb-media"><video id="lbv" muted loop playsinline controls></video></div>
+  <p class="lb-cap" id="lbc"></p>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
