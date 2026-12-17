@@ -487,12 +487,18 @@ lb.addEventListener('click', e => { if (e.target === lb || e.target.classList.co
 addEventListener('keydown', e => { if (e.key === 'Escape' && !lb.hidden) closeLB(); });
 
 /* ---------------- Reveal on scroll ---------------- */
+/* Plays every time a block enters the screen and resets once it has fully
+   left, so scrolling up or down replays the animation. */
 const rio = new IntersectionObserver(es => es.forEach(e => {
-  if (e.isIntersecting) { e.target.classList.add('in'); rio.unobserve(e.target); }
-}), { threshold: .08, rootMargin: '0px 0px -30px 0px' });
+  if (e.isIntersecting && e.intersectionRatio >= .08) e.target.classList.add('in');
+  else if (!e.isIntersecting) e.target.classList.remove('in');
+}), { threshold: [0, .08] });
+const watched = new WeakSet();
 function observeReveals() {
   const groups = new Map();
-  $$('.reveal:not(.in)').forEach(el => {
+  $$('.reveal').forEach(el => {
+    if (watched.has(el)) return;
+    watched.add(el);
     const p = el.parentElement; const i = groups.get(p) || 0; groups.set(p, i + 1);
     el.style.transitionDelay = Math.min(i * 60, 300) + 'ms';
     rio.observe(el);
@@ -540,4 +546,4 @@ $$('main section[id]').forEach(s => sio.observe(s));
 $('#yr').textContent = new Date().getFullYear();
 setLang(lang, false);
 observeReveals();
-requestAnimationFrame(() => $('.hero-title').classList.add('in'));
+rio.observe($('.hero-title'));
