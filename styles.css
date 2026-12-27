@@ -209,7 +209,7 @@ main,.nav,.footer{position:relative;z-index:1}
 .vgrid{columns:4 250px;column-gap:16px}
 .vcard{break-inside:avoid;margin-bottom:16px;border-radius:18px;overflow:hidden;background:var(--surface);border:1px solid var(--line);transition:border-color .3s;animation:fadein .5s var(--ease)}
 .vcard:hover{border-color:var(--line2)}
-.vcard.hidden{display:none}
+.vcard.hidden,.vcard.vwide.hidden{display:none}
 @keyframes fadein{from{opacity:0;transform:translateY(10px)}}
 .vmedia{position:relative;cursor:pointer;overflow:hidden;background:#000}
 .vmedia video{width:100%;height:auto;transition:transform .8s var(--ease)}
@@ -226,6 +226,16 @@ main,.nav,.footer{position:relative;z-index:1}
 .vinfo p{font-size:13.5px;color:var(--muted);line-height:1.5}
 .vinfo a{font-size:13px;font-weight:700;color:var(--accent);width:max-content}
 .vinfo a:hover{text-decoration:underline}
+.vfull{font-size:13px;font-weight:700;color:var(--accent);width:max-content;padding:4px 0;text-align:left}
+.vfull:hover{text-decoration:underline}
+/* wide card: one big work across the whole grid */
+.vwide{column-span:all;display:grid;grid-template-columns:1.7fr 1fr;align-items:center;margin-bottom:16px}
+.vwide .vmedia,.vwide .vmedia video{height:100%}.vwide .vmedia video{object-fit:cover}
+.vwide .vinfo{padding:28px 30px;gap:12px}
+.vwide .vinfo b{font-size:clamp(21px,2.2vw,28px);line-height:1.2}
+.vwide .vinfo p{font-size:15.5px}
+.vwide .vfull{font-size:15px}
+@media (max-width:900px){.vwide{grid-template-columns:1fr}.vwide .vmedia,.vwide .vmedia video{height:auto}.vwide .vinfo{padding:18px 16px 20px}}
 .center{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:28px}
 
 /* web3 */

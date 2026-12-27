@@ -27,7 +27,7 @@ const UK = {
   'hv.bot':'Telegram-бот · працює','hv.app':'Mini App','hv.video':'Рілс · 9:16','hv.web':'Вебзастосунок · дашборд','hv.code':'Фрагмент коду · Kash Alerts',
   'services.title':'Що я можу для вас зробити','services.lead':'Цифрові інструменти й відео під ваш проєкт, аудиторію та цілі.',
   'svc1.t':'Telegram-боти й Mini Apps','svc1.d':'Telegram-боти та інтерактивні Mini Apps для бізнесу, авторів і спільнот. Сповіщення, моніторинг, особисті кабінети, адмінпанелі, інтеграції з API й автоматизовані процеси.',
-  'svc2.t':'Відеомонтаж і продакшн','svc2.d':'Короткі й довгі відео для YouTube, TikTok, Instagram та інших соцмереж. Подкасти, інтерв\'ю, монтаж з кількох камер, промо, субтитри, моушн-графіка, звук і колір.',
+  'svc2.t':'Відеомонтаж і продакшн','svc2.d':'Короткі й довгі відео для YouTube, TikTok, Instagram та інших соцмереж. Подкасти, інтерв\'ю, монтаж з кількох камер, 3D-реклама в Blender, промо, субтитри, моушн-графіка, звук і колір.',
   'svc3.t':'Автоматизація й вебзастосунки','svc3.d':'Python-скрипти, автоматизовані процеси, інтеграції з API, збір даних, дашборди й вебзастосунки, які знімають рутину й роблять інформацію доступнішою.',
   'svc4.t':'Рішення для Web3 і спільнот','svc4.d':'Інструменти для Web3-проєктів, тестування продукту, структурований фідбек від користувачів, налаштування спільноти, рішення для Telegram і Discord, контент для соцмереж і дослідження на даних.',
   'svc.seeBots':'Боти й застосунки →','svc.seeVideo':'Відеороботи →','svc.seeWeb':'Вебзастосунки →','svc.seeWeb3':'Досвід у Web3 →','svc.discuss':'Обговорити проєкт',
@@ -39,8 +39,8 @@ const UK = {
   'fact.work.k':'З ким працюю','fact.work.v':'Бізнес, стартапи, автори, освітні проєкти, Web3-команди','fact.where.k':'Як найняти','fact.where.v':'Upwork (Rising Talent · Verified) або напряму',
   'projects.title':'Вибрані проєкти','projects.lead':'Боти, Mini Apps і цифрові інструменти, які я створив: від робочих продуктів до прототипів.',
   'projects.note':'Демо-ботів я вмикаю на запит: напишіть, і я запущу потрібного, щоб ви спробували. «Власний проєкт» означає, що я зробив його з власної ініціативи, а не на замовлення.',
-  'video.title':'Відеомонтаж і продакшн','video.lead':'Вибрані відеороботи: соцмережі, подкасти, промо й візуальні історії.',
-  'video.note':'Прев\'ю — короткі беззвучні уривки. ШІ-візуали й стокові відео позначені на картках. Відео RenFest © Sonnyboo / Cinestudy, використано за умовами Cinestudy; фітнес-демо зроблені з безкоштовного стоку mixkit.',
+  'video.title':'Відеомонтаж і продакшн','video.lead':'Вибрані відеороботи: 3D-анімація, соцмережі, подкасти, промо й візуальні історії.',
+  'video.note':'Прев\'ю — короткі беззвучні уривки, 3D-роботи відкриваються повністю зі звуком. ШІ-візуали й стокові відео позначені на картках. Відео RenFest © Sonnyboo / Cinestudy, використано за умовами Cinestudy; демо про фітнес, їжу й мотивацію зроблені з безкоштовного стоку mixkit. Бренди з позначкою «вигаданий» несправжні.',
   'video.cta':'Потрібне таке відео? Поговорімо.','video.yt':'YouTube · Verdigo Works',
   'web3.title':'Досвід у Web3 і участь у спільнотах','web3.lead':'Практичний досвід учасника спільнот і раннього користувача: тестнети, ноди, тестування продуктів, фідбек і допомога іншим. Я не був співробітником цих проєктів і не є їхнім офіційним партнером.',
   'w.op':'Тестування мережі й активність як учасник спільноти.','w.tia':'Налаштування й підтримка ноди, участь у тестнеті.','w.dym':'Тестнети й фідбек раннього користувача.','w.towns':'Тестування продукту й допомога людям у спільноті.','w.sol':'Активність в екосистемі та квестах спільноти.',
@@ -66,9 +66,9 @@ const T = {
     live:'Live', dev:'In Development', proto:'Prototype', pilot:'Pilot', demo:'Demo Available',
     own:'Own project', client:'Built for a brand', features:'Key features', tech:'Built with', purpose:'Why it exists',
     open:'Open in Telegram', openApp:'Open the app', source:'Source code', watch:'Watch demo video', ask:'Request a demo',
-    all:'All', shorts:'Shorts & Reels', long:'Long-form Videos', podcast:'Podcasts & Interviews', multicam:'Multicam Editing', promo:'Promotional Videos', motion:'Motion Graphics',
+    all:'All', d3:'3D', cuts:'Clips from long videos', shorts:'Shorts & Reels', long:'Long-form Videos', podcast:'Podcasts & Interviews', multicam:'Multicam Editing', promo:'Promotional Videos', motion:'Motion Graphics',
     ctaT:'Have an idea for a bot?', ctaD:'Tell me what it should do. I’ll show you a similar demo and suggest how to build yours.', ctaB:'Discuss a project',
-    full:'Watch the full version ↗', ai:'AI-generated visuals', stock:'Stock footage · demo', did:'What I did',
+    full:'Watch the full version ↗', ai:'AI-generated visuals', stock:'Stock footage · demo', concept:'Concept brand', personal:'Personal project', sound:'Watch with sound', site:'Open the website', play:'Play in browser', did:'What I did',
     readX:'More on X ↗', data:'Data', send:'Send request', sendTg:'Copy & open Telegram', sending:'Sending…',
     sent:'Thank you! Your request has been sent. I usually reply within a day.',
     failed:'The request could not be sent. Please message me on Telegram instead.',
@@ -82,9 +82,9 @@ const T = {
     live:'Працює', dev:'У розробці', proto:'Прототип', pilot:'Пілот', demo:'Демо доступне',
     own:'Власний проєкт', client:'Зроблено для бренду', features:'Основні функції', tech:'Технології', purpose:'Навіщо',
     open:'Відкрити в Telegram', openApp:'Відкрити застосунок', source:'Код на GitHub', watch:'Дивитися демо-відео', ask:'Запросити демо',
-    all:'Усе', shorts:'Шортси й рілси', long:'Довгі відео', podcast:'Подкасти й інтерв\'ю', multicam:'Кілька камер', promo:'Промо-ролики', motion:'Моушн-графіка',
+    all:'Усе', d3:'3D', cuts:'Нарізка з довгих відео', shorts:'Шортси й рілси', long:'Довгі відео', podcast:'Подкасти й інтерв\'ю', multicam:'Кілька камер', promo:'Промо-ролики', motion:'Моушн-графіка',
     ctaT:'Маєте ідею для бота?', ctaD:'Розкажіть, що він має робити. Покажу схоже демо й підкажу, як зробити ваш.', ctaB:'Обговорити проєкт',
-    full:'Дивитися повністю ↗', ai:'ШІ-візуали', stock:'Сток · демо', did:'Що я зробив',
+    full:'Дивитися повністю ↗', ai:'ШІ-візуали', stock:'Сток · демо', concept:'Вигаданий бренд', personal:'Власний проєкт', sound:'Дивитися зі звуком', site:'Відкрити сайт', play:'Грати в браузері', did:'Що я зробив',
     readX:'Більше в X ↗', data:'Дані', send:'Надіслати заявку', sendTg:'Скопіювати й відкрити Telegram', sending:'Надсилаю…',
     sent:'Дякую! Заявку надіслано. Зазвичай відповідаю протягом доби.',
     failed:'Не вдалося надіслати заявку. Напишіть мені, будь ласка, у Telegram.',
@@ -184,6 +184,30 @@ const PROJECTS = [
     note:{en:'Runs locally; independent research tool, not affiliated with Kash.', uk:'Працює локально; незалежний інструмент, не пов\'язаний з Kash.'}
   },
   {
+    id:'klarblock', status:'live', owner:'own', title:'Klarblock', wide:true,
+    imgs:['img/klarblock.jpg'],
+    cat:{en:'Web app · Base network explorer', uk:'Вебзастосунок · провідник мережею Base'},
+    purpose:{en:'Explains what is happening on Base in plain words. Paste a wallet, token, contract or transaction and see what it is, with the source of every number.', uk:'Простими словами пояснює, що відбувається в мережі Base. Вставте гаманець, токен, контракт чи транзакцію й побачите, що це таке, з джерелом кожної цифри.'},
+    features:{
+      en:['Plain-language pages for wallets, tokens and transactions','Wallet passport: a picture of your activity on Base','Live 3D scene built from real new blocks','App catalogue and Base news, no sign-up or wallet needed to look around'],
+      uk:['Зрозумілі сторінки гаманців, токенів і транзакцій','Паспорт гаманця: картинка вашої активності в Base','Жива 3D-сцена зі справжніх нових блоків','Каталог застосунків і новини Base, для перегляду не потрібні реєстрація й гаманець']},
+    tech:['JavaScript','Base RPC','Alchemy API','3D graphics','Vercel'],
+    links:[{k:'site',href:'https://klarblock.vercel.app',primary:true}],
+    note:{en:'Independent project, not affiliated with Base or Coinbase.', uk:'Незалежний проєкт, не пов\'язаний з Base чи Coinbase.'}
+  },
+  {
+    id:'rooftop', status:'live', owner:'own', title:'KASH Rooftop Rush', wide:true,
+    imgs:['img/rooftop.jpg'], pos:'0% 50%',
+    cat:{en:'Browser game · pixel-art runner', uk:'Браузерна гра · піксельний ранер'},
+    purpose:{en:'A free fan game for the Kash community. A fox runs across city rooftops, collects coins and dodges obstacles while the city and the weather change.', uk:'Безкоштовна фанатська гра для спільноти Kash. Лис біжить дахами міста, збирає монети й оминає перешкоди, а місто й погода змінюються.'},
+    features:{
+      en:['Five districts, each with its own light and weather','Helpers with abilities, power-ups and market events','Checkpoints: close the tab and continue the run later','Original 16-bit music and sound'],
+      uk:['П\'ять районів, у кожного своє світло й погода','Помічники зі здібностями, бонуси й ринкові події','Чекпоінти: можна закрити вкладку й продовжити забіг пізніше','Власна 16-бітна музика й звуки']},
+    tech:['Phaser 4','TypeScript','Vite','GitHub Pages'],
+    links:[{k:'play',href:'https://verdigo93.github.io/kash-rooftop-rush/',primary:true}],
+    note:{en:'Fan project, not an official Kash product.', uk:'Фанатський проєкт, не офіційний продукт Kash.'}
+  },
+  {
     id:'basehub', status:'dev', owner:'own', title:'Base Activity Hub', wide:true,
     imgs:['img/basehub.jpg'],
     cat:{en:'Web3 dashboard · Base network', uk:'Web3-дашборд · мережа Base'},
@@ -202,6 +226,33 @@ const PROJECTS = [
    r: aspect label, d: duration, yt: link to full version (optional)
    tag: 'ai' or 'stock' badge (optional) */
 const VIDEOS = [
+  {id:'desert', c:['d3','motion'], r:'16:9', d:'0:18', tag:'personal', wide:true, full:true,
+    en:['Desert Traveler, a 3D short film','A lone traveler crosses the dunes past a crashed ship and an old stone gate. Every shot is a 3D scene built and rendered in Blender, with no AI video generator involved.'],
+    uk:['Desert Traveler, короткий 3D-фільм','Самотній мандрівник іде дюнами повз розбитий корабель і стару кам\'яну браму. Кожен кадр — це 3D-сцена, зібрана й відрендерена в Blender, без ШІ-генераторів відео.'],
+    facts:{
+      en:['Real motion-capture walk, corrected until the steps looked natural','Ship, crawler and desert built for this scene','Wind on the cape and 162,000 simulated grains of sand','Rendered in Cycles at 1440p, 60 fps, with sound'],
+      uk:['Справжня хода з motion capture, виправлена до природного кроку','Корабель, краулер і пустеля зроблені саме для цієї сцени','Вітер у плащі й 162 000 змодельованих піщинок','Рендер у Cycles, 1440p, 60 к/с, зі звуком']}},
+  {id:'tallmorn', c:['d3','promo'], r:'16:9', d:'0:10', tag:'concept', full:true,
+    en:['TALLMORN, 3D café ad','Breakfast stacks up on a coffee cup in one unbroken shot, and every landing hits the beat. Blender animation, lighting and original music. Food models: NVIDIA SimReady Assets, CC BY 4.0.'],
+    uk:['TALLMORN, 3D-реклама кав\'ярні','Сніданок складається у вежу на стаканчику кави. Усе одним кадром, кожне приземлення в ритм музики. Анімація й світло в Blender, музика власна. Моделі їжі: NVIDIA SimReady Assets, CC BY 4.0.']},
+  {id:'halvo', c:['d3','promo'], r:'16:9', d:'0:10', tag:'concept', full:true,
+    en:['HALVO, 3D speaker ad','A round speaker splits into two and fills the frame with colour. Modelled, animated and rendered in Blender, with music made for the cut.'],
+    uk:['HALVO, 3D-реклама колонки','Кругла колонка розділяється на дві й заповнює кадр кольором. Модель, анімація й рендер у Blender, музика зроблена під монтаж.']},
+  {id:'cuts', c:['cuts','shorts','multicam'], r:'16:9', d:'3 shorts',
+    en:['One film cut into three shorts','Three separate stories found in a 10-minute documentary. Each one got its own hook, vertical reframing, word-by-word captions and clean sound. Footage © Sonnyboo / Cinestudy.'],
+    uk:['Один фільм, нарізаний на три шортси','Три окремі історії з десятихвилинного документального фільму. У кожної свій гачок, вертикальне кадрування, субтитри по словах і чистий звук. Відео © Sonnyboo / Cinestudy.']},
+  {id:'zora', c:['d3','promo','shorts'], r:'9:16', d:'0:10', tag:'concept', full:true,
+    en:['ZORA, 3D drink ad','Vertical product shot with a can, ice, citrus slices and drops in the air.'],
+    uk:['ZORA, 3D-реклама напою','Вертикальний продуктовий ролик: банка, лід, часточки цитрусів і краплі в повітрі.']},
+  {id:'desert_process', c:['d3'], r:'16:9', d:'breakdown', tag:'personal', full:true,
+    en:['How Desert Traveler was made','The same shot in stages: motion capture, cloth and sand simulation, final render.'],
+    uk:['Як зроблено Desert Traveler','Той самий кадр поетапно: motion capture, симуляція тканини й піску, фінальний рендер.']},
+  {id:'aura', c:['d3','promo'], r:'16:9', d:'0:12', tag:'concept', full:true,
+    en:['AURA, 3D perfume ad','Glass, liquid, gold and silk in a dark studio, ending on the bottle and the tagline.'],
+    uk:['AURA, 3D-реклама парфумів','Скло, рідина, золото й шовк у темній студії, у фіналі флакон і слоган.']},
+  {id:'klarblock', c:['promo','motion'], r:'16:9', d:'0:50', link:'https://klarblock.vercel.app',
+    en:['Klarblock launch video','Presentation of my own web app. The graphics are drawn by the site\'s code from real Base network data.'],
+    uk:['Ролик до запуску Klarblock','Презентація мого вебзастосунку. Графіку малює код самого сайту зі справжніх даних мережі Base.']},
   {id:'why_kash', c:['promo','motion'], r:'16:9', d:'0:59', tag:'ai',
     en:['“Why Kash” promo','Script, AI-generated photoreal stills, product UI placed into screens, animation, AI voice-over, captions.'],
     uk:['Промо «Чому Kash»','Сценарій, фотореалістичні ШІ-кадри, інтерфейс продукту в екранах, анімація, ШІ-озвучка, субтитри.']},
@@ -217,7 +268,7 @@ const VIDEOS = [
   {id:'trailer', c:['promo','motion'], r:'16:9', d:'1:24',
     en:['Kash brand trailer','Motion graphics, product screen recordings, founder interview excerpt, music and sound.'],
     uk:['Трейлер бренду Kash','Моушн-графіка, записи екрана продукту, уривок інтерв\'ю із засновником, музика й звук.']},
-  {id:'wedding', c:['shorts','multicam'], r:'9:16', d:'short',
+  {id:'wedding', c:['cuts','shorts','multicam'], r:'9:16', d:'short',
     en:['Documentary short','Vertical story cut from the two-camera film: reframing, captions, colour, sound. Footage © Sonnyboo / Cinestudy.'],
     uk:['Документальний шортс','Вертикальна історія з фільму на дві камери: кадрування, субтитри, колір, звук. Відео © Sonnyboo / Cinestudy.']},
   {id:'solana', c:['shorts','promo','motion'], r:'9:16', d:'0:21',
@@ -235,11 +286,17 @@ const VIDEOS = [
   {id:'boxing', c:['shorts'], r:'9:16', d:'0:21', tag:'stock', yt:'https://youtube.com/shorts/YnhtIFveFDc',
     en:['Boxing story (demo)','Short story reel from stock footage with AI voice-over.'],
     uk:['Історія боксера (демо)','Коротка історія зі стокових кадрів з ШІ-озвучкою.']},
+  {id:'pizza', c:['shorts'], r:'9:16', d:'0:20', tag:'stock', yt:'https://youtube.com/shorts/xOxhMzgnyOA',
+    en:['Pizza review (demo)','Food review format from stock footage: AI voice-over, scores that add up on screen and a final verdict.'],
+    uk:['Огляд піци (демо)','Формат фуд-огляду зі стокових кадрів: ШІ-озвучка, оцінки, що накопичуються на екрані, і фінальний вердикт.']},
+  {id:'motivation', c:['shorts'], r:'9:16', d:'0:22', tag:'stock', yt:'https://youtube.com/shorts/H3ZS3jAMo0Y',
+    en:['The Whole Plan (demo)','Motivational short from stock footage with four chapters, a progress bar and captions.'],
+    uk:['The Whole Plan (демо)','Мотиваційний шортс зі стокових кадрів: чотири розділи, смуга прогресу й субтитри.']},
   {id:'stavka', c:['shorts','motion'], r:'9:16', d:'0:23',
     en:['Meme short','Screenshots with zooms and highlights, meme inserts, captions and sound.'],
     uk:['Мем-шортс','Скріни з наближеннями й виділеннями, вставки мемів, субтитри й звук.']}
 ];
-const VCATS = ['all','shorts','long','podcast','multicam','promo','motion'];
+const VCATS = ['all','d3','cuts','shorts','long','podcast','multicam','promo','motion'];
 
 /* ---------------- Research (add new items to the top of this list) ---------------- */
 const RESEARCH = [
@@ -339,7 +396,7 @@ function applyFilter() {
 function renderVideos() {
   const grid = $('#vgrid');
   grid.innerHTML = VIDEOS.map(v => `
-  <article class="vcard" data-id="${v.id}" data-c="${v.c.join(' ')}">
+  <article class="vcard${v.wide ? ' vwide' : ''}" data-id="${v.id}" data-c="${v.c.join(' ')}">
     <div class="vmedia" tabindex="0" role="button" aria-label="${esc(v[lang][0])}">
       <video src="media/${v.id}.mp4" poster="media/${v.id}.jpg" muted loop playsinline preload="none" class="r${v.r.replace(':', 'x')}"></video>
       <span class="ratio">${v.r} · ${esc(v.d)}</span>
@@ -350,7 +407,10 @@ function renderVideos() {
       <small>${v.c.map(c => esc(t(c))).join(' · ')}</small>
       <b>${esc(v[lang][0])}</b>
       <p>${esc(v[lang][1])}</p>
+      ${v.facts ? `<ul class="checks sm">${v.facts[lang].map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+      ${v.full ? `<button type="button" class="vfull">${esc(t('sound'))}</button>` : ''}
       ${v.yt ? `<a href="${v.yt}" target="_blank" rel="noopener">${esc(t('full'))}</a>` : ''}
+      ${v.link ? `<a href="${v.link}" target="_blank" rel="noopener">${esc(t('site'))} ↗</a>` : ''}
     </div>
   </article>`).join('');
   $$('.vcard').forEach(card => {
@@ -360,6 +420,7 @@ function renderVideos() {
     const stop = () => { vid.pause(); card.classList.remove('playing'); };
     if (matchMedia('(hover: hover)').matches) { m.addEventListener('mouseenter', play); m.addEventListener('mouseleave', stop); }
     m.addEventListener('click', () => openLB(v));
+    const fb = $('.vfull', card); if (fb) fb.addEventListener('click', () => openLB(v));
     m.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLB(v); } });
     if (touchIO) touchIO.observe(m);
   });
@@ -469,9 +530,10 @@ const lb = $('#lb'), lbv = $('#lbv');
 let lastFocus;
 function openLB(v) {
   lastFocus = document.activeElement;
-  lbv.src = `media/${v.id}.mp4`; lbv.poster = `media/${v.id}.jpg`;
+  // `full` videos have a complete version with sound in media/full/
+  lbv.muted = !v.full; lbv.src = `media/${v.full ? 'full/' : ''}${v.id}.mp4`; lbv.poster = `media/${v.id}.jpg`;
   $('#lbt').textContent = v[lang][0]; $('#lbc').textContent = v[lang][1];
-  const a = $('#lbl'); if (v.yt) { a.href = v.yt; a.textContent = t('full'); a.hidden = false; } else a.hidden = true;
+  const a = $('#lbl'); if (v.yt || v.link) { a.href = v.yt || v.link; a.textContent = v.yt ? t('full') : t('site') + ' ↗'; a.hidden = false; } else a.hidden = true;
   lb.hidden = false; requestAnimationFrame(() => lb.classList.add('open'));
   lbv.play().catch(() => {});
   $('.lb-close').focus();
